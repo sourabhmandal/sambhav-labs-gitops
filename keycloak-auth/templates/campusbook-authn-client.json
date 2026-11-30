@@ -53,6 +53,7 @@
   "fullScopeAllowed": true,
   "nodeReRegistrationTimeout": -1,
   "defaultClientScopes": [
+    "group_membership",
     "service_account",
     "web-origins",
     "acr",
