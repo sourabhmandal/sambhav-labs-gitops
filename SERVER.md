@@ -25,23 +25,7 @@ aws secretsmanager get-secret-value \
 
 docker compose -f campusbook-be/docker-compose.prod.yml up -d
 ```
-
-5. Run Zitadel
-
-```bash
-aws secretsmanager get-secret-value \
-  --secret-id prod/sambhav-zitadel \
-  --region us-east-1 \
-  --query 'SecretString' \
-  --output text \
-  | jq -r 'to_entries[] | "\(.key)=\(.value | tostring)"' > zitadel-auth/.env
-
-docker compose -f zitadel-auth/zitadel-compose.migrate.yml up --remove-orphans
-
-docker compose -f zitadel-auth/docker-compose.yml up -d --remove-orphans
-```
-
-6. Run Keycloak
+5. Run Keycloak
 
 ```bash
 aws secretsmanager get-secret-value \
