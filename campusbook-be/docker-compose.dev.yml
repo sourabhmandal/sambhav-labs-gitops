@@ -1,6 +1,6 @@
 services:
   campusbook-dev:
-    image: ghcr.io/sourabhmandal/campusbook-go:dev
+    image: ghcr.io/sourabhmandal/campusbook:dev
     pull_policy: always
     restart: unless-stopped
     deploy:
