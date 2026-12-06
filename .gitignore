@@ -1,3 +1,4 @@
 signoz-monitoring/pours/*
 .env
 .DS_Store
+/keycloak-auth/users

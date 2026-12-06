@@ -1,7 +1,7 @@
 {
-  "clientId": "campusbook-authz",
-  "name": "Campusbook Authorization",
-  "description": "Campusbook Authorization Client",
+  "clientId": "aitp-authz",
+  "name": "AITPune Authorization",
+  "description": "AITPune Authorization Client",
   "rootUrl": "",
   "adminUrl": "",
   "baseUrl": "",

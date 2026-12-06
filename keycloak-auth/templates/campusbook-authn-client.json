@@ -1,7 +1,7 @@
 {
-  "clientId": "campusbook-authn",
-  "name": "Campusbook Authn",
-  "description": "Campusbook Authn",
+  "clientId": "aitp-authn",
+  "name": "AITPune Authn",
+  "description": "AITPune Authn Client",
   "rootUrl": "http://localhost:3000",
   "adminUrl": "http://localhost:3000/",
   "baseUrl": "http://localhost:3000",

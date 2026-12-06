@@ -1,6 +1,6 @@
 {
   "id": "703244f1-de4f-417e-a529-0e3a139b2eaa",
-  "realm": "campusbook",
+  "realm": "aitpune",
   "notBefore": 0,
   "defaultSignatureAlgorithm": "RS256",
   "revokeRefreshToken": true,
