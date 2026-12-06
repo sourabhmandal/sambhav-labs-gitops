@@ -1,1 +1,0 @@
-CREATE DATABASE zitadel OWNER postgres;
