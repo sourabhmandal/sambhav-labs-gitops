@@ -19,7 +19,9 @@ services:
 
     ports:
       - "8080:8080"
-
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
     env_file:
       - path: .env
         required: false
@@ -44,6 +46,7 @@ services:
       KC_METRICS_ENABLED: "true"
       KC_FEATURES: preview
       KC_LOG_LEVEL: info
+      JAVA_OPTS_APPEND: "-Djava.net.preferIPv4Stack=true"
 
     networks:
       - keycloak
