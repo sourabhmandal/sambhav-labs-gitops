@@ -61,7 +61,6 @@ services:
     build:
       context: ./backup
       dockerfile: Dockerfile
-    image: sambhav/keycloak-pg-backup:17
     container_name: keycloak-postgres-backup
     restart: unless-stopped
 
