@@ -6,7 +6,7 @@ services:
     deploy:
       mode: replicated
       replicas: 1
-    command: ["dev"]
+    command: ["dev", "-service-account"]
     healthcheck:
       test: ["CMD", "wget", "-qO-", "http://localhost:8000/health"]
       interval: 10s
