@@ -1917,11 +1917,10 @@
       "builtIn": false,
       "authenticationExecutions": [
         {
-          "authenticatorConfig": "first-broker-login-autolink create unique user config",
-          "authenticator": "idp-create-user-if-unique",
+          "authenticator": "idp-detect-existing-broker-user",
           "authenticatorFlow": false,
-          "requirement": "ALTERNATIVE",
-          "priority": 0,
+          "requirement": "REQUIRED",
+          "priority": 10,
           "autheticatorFlow": false,
           "userSetupAllowed": false
         },
@@ -1929,7 +1928,7 @@
           "authenticator": "idp-auto-link",
           "authenticatorFlow": false,
           "requirement": "ALTERNATIVE",
-          "priority": 10,
+          "priority": 11,
           "autheticatorFlow": false,
           "userSetupAllowed": false
         }
@@ -2094,13 +2093,6 @@
     {
       "id": "d0242762-ae08-4ea4-bb1b-f683742eb452",
       "alias": "create unique user config",
-      "config": {
-        "require.password.update.after.registration": "false"
-      }
-    },
-    {
-      "id": "3ed23939-b377-4a31-9c8d-5b716e838ca4",
-      "alias": "first-broker-login-autolink create unique user config",
       "config": {
         "require.password.update.after.registration": "false"
       }
