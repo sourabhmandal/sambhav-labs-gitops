@@ -3,23 +3,27 @@
   "name": "AITPune Authn",
   "description": "AITPune Authn Client",
   "rootUrl": "http://localhost:3000",
-  "adminUrl": "http://localhost:3000/",
-  "baseUrl": "http://localhost:3000",
+  "adminUrl": "https://www.aitplacements.in",
+  "baseUrl": "https://www.aitplacements.in",
   "surrogateAuthRequired": false,
   "enabled": true,
   "alwaysDisplayInConsole": true,
   "clientAuthenticatorType": "client-secret",
   "secret": "icMOJfym2pAjnehZTxnKYEkH6qtxaAjkLby0JQwep4YPm9QvPynQa3PNeAcXZb18EXlkU19h6ZXF3hzhgwBXWx",
   "redirectUris": [
-    "http://localhost:3000/api/auth/callback",
+    "https://campusbook.aitplacements.in/*",
+    "https://campusbook.aitplacements.in/api/auth/callback",
     "http://localhost:3000/*",
-    "http://localhost:8000/*",
-    "http://localhost:8000/api/auth/callback"
+    "https://www.aitplacements.in/*",
+    "http://localhost:8000/api/auth/callback",
+    "https://www.aitplacements.in/api/auth/callback"
   ],
   "webOrigins": [
     "+",
     "http://localhost:8000",
-    "http://localhost:3000"
+    "http://localhost:3000",
+    "https://campusbook.aitplacements.in",
+    "https://www.aitplacements.in"
   ],
   "notBefore": 0,
   "bearerOnly": false,
@@ -39,7 +43,7 @@
     "standard.token.exchange.enabled": "true",
     "login_theme": "campusbook-theme",
     "frontchannel.logout.session.required": "true",
-    "post.logout.redirect.uris": "http://localhost:3000/",
+    "post.logout.redirect.uris": "https://www.aitplacements.in/##http://localhost:3000/*",
     "oauth2.device.authorization.grant.enabled": "false",
     "use.jwks.url": "false",
     "backchannel.logout.revoke.offline.tokens": "false",
